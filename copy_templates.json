@@ -1,0 +1,257 @@
+{
+ "page_types": {
+  "saas": {
+   "label": "SaaS",
+   "cta_type": "trial",
+   "target": "teams",
+   "category": "software tool",
+   "sections": [
+    "hero",
+    "problem",
+    "solution",
+    "benefits",
+    "features",
+    "testimonials",
+    "pricing",
+    "faq",
+    "cta"
+   ]
+  },
+  "ecommerce": {
+   "label": "E-commerce",
+   "cta_type": "purchase",
+   "target": "shoppers",
+   "category": "product",
+   "sections": [
+    "hero",
+    "benefits",
+    "products",
+    "social_proof",
+    "offer",
+    "faq",
+    "cta"
+   ]
+  },
+  "course": {
+   "label": "Course",
+   "cta_type": "enroll",
+   "target": "learners",
+   "category": "course",
+   "sections": [
+    "hero",
+    "problem",
+    "curriculum",
+    "benefits",
+    "instructor",
+    "testimonials",
+    "pricing",
+    "faq",
+    "cta"
+   ]
+  },
+  "service": {
+   "label": "Service",
+   "cta_type": "consultation",
+   "target": "clients",
+   "category": "service",
+   "sections": [
+    "hero",
+    "problem",
+    "solution",
+    "process",
+    "benefits",
+    "testimonials",
+    "faq",
+    "cta"
+   ]
+  },
+  "app": {
+   "label": "Mobile App",
+   "cta_type": "download",
+   "target": "users",
+   "category": "app",
+   "sections": [
+    "hero",
+    "features",
+    "benefits",
+    "screenshots",
+    "testimonials",
+    "cta"
+   ]
+  }
+ },
+ "tones": {
+  "professional": {
+   "adjective": "Smarter",
+   "opener": "Built for results.",
+   "closer": "Get started today."
+  },
+  "friendly": {
+   "adjective": "Easier",
+   "opener": "Say hello to less stress.",
+   "closer": "Come give it a try."
+  },
+  "exciting": {
+   "adjective": "Boldest",
+   "opener": "Big things start here.",
+   "closer": "Jump in now!"
+  },
+  "inspiring": {
+   "adjective": "Empowering",
+   "opener": "Your next step starts here.",
+   "closer": "Begin your journey."
+  },
+  "trustworthy": {
+   "adjective": "Reliable",
+   "opener": "Clear, honest and dependable.",
+   "closer": "Talk to us today."
+  }
+ },
+ "headlines": {
+  "benefit": [
+   "{Benefit} Without {Pain}",
+   "The {adjective} Way to {Benefit}",
+   "Finally, a Simple Way to {Benefit}"
+  ],
+  "aida": [
+   "Ready to {Benefit}?",
+   "What If You Could {Benefit}?"
+  ],
+  "pas": [
+   "Tired of {Pain}?",
+   "Stop {Pain}. {Benefit}."
+  ],
+  "fab": [
+   "{product}: Built to Help You {Benefit}",
+   "Meet {product}, Your Way to {Benefit}"
+  ],
+  "social_proof": [
+   "Join {count} {Target} Using {product}"
+  ]
+ },
+ "subheadlines": [
+  "{opener} {product} helps {target} {benefit_their} without {pain_their}.",
+  "{opener} Designed for {target} who want to {benefit_their}. {closer}",
+  "{product} is the {category} that helps you {benefit}. {closer}"
+ ],
+ "benefits": [
+  {
+   "icon": "⚡",
+   "title": "Save Time",
+   "text": "Spend less time {pain} and more time on what matters."
+  },
+  {
+   "icon": "🎯",
+   "title": "Clear Focus",
+   "text": "Every part of {product} is designed to help you {benefit}."
+  },
+  {
+   "icon": "📱",
+   "title": "Easy to Use",
+   "text": "A simple experience made for {target} at any skill level."
+  },
+  {
+   "icon": "🚀",
+   "title": "Grows With You",
+   "text": "Start small and do more as your needs grow."
+  },
+  {
+   "icon": "🤝",
+   "title": "Made for You",
+   "text": "Built around the daily needs of {target}."
+  },
+  {
+   "icon": "✅",
+   "title": "Less Hassle",
+   "text": "Get going quickly, without {pain}."
+  }
+ ],
+ "cta": {
+  "trial": {
+   "headline": [
+    "Try {product} Free",
+    "Start Your Free Trial"
+   ],
+   "button": [
+    "Start Free Trial",
+    "Get Started Free"
+   ],
+   "subtext": "{trial_days}-day free trial. Cancel anytime."
+  },
+  "purchase": {
+   "headline": [
+    "Get {product} Today",
+    "Bring Home {product}"
+   ],
+   "button": [
+    "Buy Now",
+    "Order Now"
+   ],
+   "subtext": "{guarantee_days}-day returns."
+  },
+  "enroll": {
+   "headline": [
+    "Enroll in {product} Today",
+    "Start Learning {product}"
+   ],
+   "button": [
+    "Enroll Now",
+    "Start Learning"
+   ],
+   "subtext": "{guarantee_days}-day refund policy."
+  },
+  "consultation": {
+   "headline": [
+    "Get a Free Consultation",
+    "Let's Talk About Your Goals"
+   ],
+   "button": [
+    "Book Free Call",
+    "Schedule a Call"
+   ],
+   "subtext": "Free first call. No obligation."
+  },
+  "download": {
+   "headline": [
+    "Download {product}",
+    "Get the {product} App"
+   ],
+   "button": [
+    "Download Now",
+    "Install the App"
+   ],
+   "subtext": "Available on [APP STORES]."
+  }
+ },
+ "faqs": [
+  {
+   "q": "What is {product}?",
+   "a": "{product} is a {category} that helps {target} {benefit_their}."
+  },
+  {
+   "q": "Who is {product} for?",
+   "a": "It is made for {target} who want to stop {pain_their}."
+  },
+  {
+   "q": "How do I get started?",
+   "a": "Click \"{button}\" and follow the short setup steps."
+  },
+  {
+   "q": "How much does it cost?",
+   "a": "Plans start at {price}."
+  },
+  {
+   "q": "Can I get a refund?",
+   "a": "Yes, within {guarantee_days} days. [Add your refund terms]"
+  },
+  {
+   "q": "How do I get help?",
+   "a": "Contact our support team at {support}."
+  }
+ ],
+ "testimonials": [
+  "\"Before {product}, we struggled with {pain_our}. Now we can {benefit_our}.\" - [Customer Name], [Role]",
+  "\"{product} made it much easier to {benefit_our}.\" - [Customer Name], [Role]",
+  "\"What I liked most about {product} was [specific detail].\" - [Customer Name], [Role]"
+ ]
+}
